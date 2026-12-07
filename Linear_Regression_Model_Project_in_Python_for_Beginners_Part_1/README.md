@@ -1,5 +1,5 @@
 ## Linear_Regression_Model_Project_in_Python_for_Beginners_Part_1
-Machine Learning Linear Regression Project in Python to build a simple linear regression model and master the fundamentals of regression for beginners.
+Machine Learning Linear Regression Project in Python to build a simple linear regression model and explain the fundamentals of regression for beginners.
 
 **Note: If you're looking for hands-on practical implementation and code explanations, please refer to the accompanying Jupyter code for this project. It is designed to guide you through the process of building a simple linear regression model, and it is self-explanatory.**
 
@@ -30,7 +30,7 @@ Machine Learning Linear Regression Project in Python to build a simple linear re
 
 
 ## 1. Introduction <a name="1-introduction"></a>
-This README file provides an overview of essential concepts and topics related to regression analysis and statistics. It is a comprehensive guide for understanding, applying, and interpreting regression techniques, as well as grasping fundamental statistical concepts.
+This README file provides an overview of essential concepts and topics related to regression analysis and statistics. It is a guide to understanding, applying, and interpreting regression techniques, as well as grasping fundamental statistical concepts.
 
 
 ## 2. What is Regression <a name="2-what-is-regression"></a>
