@@ -13,7 +13,7 @@ Machine learning projects in Python, written as Jupyter notebooks with an explan
 ```bash
 git clone https://github.com/srihari-sirisipalli/hands-on-machine-learning-projects.git
 cd hands-on-machine-learning-projects
-pip install jupyter numpy pandas matplotlib scikit-learn
+pip install jupyter numpy pandas matplotlib seaborn scikit-learn
 jupyter notebook
 ```
 
